@@ -1,0 +1,6 @@
+google-generativeai
+qiskit
+qiskit-aer
+cryptography
+python-dotenv
+flask
